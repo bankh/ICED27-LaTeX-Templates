@@ -1,8 +1,12 @@
 # ICED27 LaTeX Template (Unofficial)
 
 [![Open in Overleaf](<https://img.shields.io/badge/Open%20in-Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white>)](https://www.overleaf.com/docs?snip_uri=https%3A%2F%2Fcodeload.github.com%2Fbankh%2FICED27-LaTeX-Templates%2Fzip%2Frefs%2Fheads%2Fmain&engine=xelatex&main_document=main.tex)
+[![View on Overleaf](<https://img.shields.io/badge/View%20on-Overleaf-138A07?style=for-the-badge&logo=overleaf&logoColor=white>)](https://www.overleaf.com/project/6b0e43e575dd82c20f644ddb/share#26a4bbfe764e86936c23519527bda2ff50fb9a913d92c62e)
 
-Click the badge to open a copy of this template as a new project in your Overleaf account. It compiles with XeLaTeX and shows the PDF preview right away. Overleaf does not provide Trebuchet MS, so headings fall back to PT Sans there.
+- **Open in Overleaf** copies this template into a new project in your own Overleaf account, ready to edit. It compiles with XeLaTeX and shows the PDF preview right away.
+- **View on Overleaf** opens the shared project read-only, so you can browse the source and the compiled PDF without making a copy.
+
+Overleaf does not provide Trebuchet MS, so headings fall back to PT Sans there.
 
 <p align="center">
   <img src="preview/page-1.png" width="45%" alt="Page 1: first-page header, title, metadata placeholder and headings">
