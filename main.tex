@@ -1,0 +1,116 @@
+% ICED27 paper -- example for the unofficial ICED27 LaTeX template
+% Copyright (c) 2026 Hassan Sinan Bank
+% Colorado State University, Fort Collins, CO, USA
+% Contact: sinan.bank@colostate.edu
+%
+% Compile with:  latexmk          (XeLaTeX + biber, see latexmkrc)
+%           or:  xelatex main && biber main && xelatex main && xelatex main
+%
+% Rules from the ICED27 Instructions for Authors:
+%  * max. 10 pages, A4, including acknowledgements, references, appendices
+%  * no author names, affiliations, abstract or keywords in the paper
+%    (entered in ConfTool; the organisers fill the metadata placeholder)
+%  * title and all headings in sentence case, no final full stop
+%  * heading levels 1-3 only; captions without final full stop
+%  * APA 7th edition citations; every reference must carry its DOI
+%  * no page numbers, custom headers/footers, comments or markup
+%  * first submission: PDF only; camera-ready: PDF *and* DOCX (Word template)
+\documentclass{iced27}
+
+\addbibresource{references.bib}
+
+\title{Enter paper title here}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+Section 1 text. Cite in APA style with \verb|\parencite| for parenthetical
+citations \parencite{Camburn2017} and \verb|\textcite| for narrative ones, e.g.\
+\textcite{Jiao2022} argue that \ldots{} Direct quotes include the page number
+\parencite[p.~15]{Hubka1996}. Several works: \parencite{Pahl2007,Zhu2022}.
+
+\section{First level heading}
+Section 2 text. Use \textbf{bold} (Strong), \emph{italic} (Emphasis) and
+\intenseemph{bold italic} (Intense Emphasis). SI units throughout, e.g.\
+100~mm, 10~kN, 30~N/mm\textsuperscript{2}; subscripts x\textsubscript{2}.
+
+\subsection{Second level heading}
+Subsection 2.1 text.
+
+\subsubsection{Third level heading}
+Subsection 2.1.1 text.
+
+\subsection{Lists}
+Bulleted list:
+\begin{itemize}
+  \item First level
+  \begin{itemize}
+    \item Second level
+    \begin{itemize}
+      \item Third level
+    \end{itemize}
+  \end{itemize}
+\end{itemize}
+Numbered list:
+\begin{enumerate}
+  \item First level
+  \begin{enumerate}
+    \item Second level
+  \end{enumerate}
+\end{enumerate}
+Lettered list:
+\begin{letteredlist}
+  \item First level
+  \begin{letteredlist}
+    \item Second level
+  \end{letteredlist}
+\end{letteredlist}
+
+\subsection{Tables, figures and equations}
+Tables and figures must be cited in the text before they appear
+(Table~\ref{tab:example}, Figure~\ref{fig:example}).
+
+\begin{table}[htbp]
+  \caption{Table captions must be placed above tables}
+  \label{tab:example}
+  \begin{tabular}{p{4.9cm}p{4.9cm}p{4.9cm}}
+    \hline
+    \multicolumn{3}{c}{\textbf{The default table header is formatted in bold font.}} \\
+    \hline
+    Table text left & \centering Table text centre & \raggedleft\arraybackslash Table text right \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \includegraphics[width=0.75\textwidth]{example-image}
+  \caption{Figure captions must be placed below figures}
+  \label{fig:example}
+\end{figure}
+
+Equations are left aligned with a 1.27~cm indent and numbered at the right
+margin (Equation~\ref{eq:example}).
+\begin{equation}
+  E = \frac{1}{2} m v^{2} + m g h
+  \label{eq:example}
+\end{equation}
+Direct quotes use the quote environment and quotation marks:
+\begin{quote}
+  \enquote{Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+  eiusmod tempor incididunt ut labore et dolore magna aliqua.}
+\end{quote}
+
+\section*{Acknowledgement}
+Acknowledgement(s) (if any) should be placed before references, with the
+title in \enquote{Unnumbered heading} style (without numeration).
+
+% References heading is printed as an unnumbered heading
+\nocite{*}
+\printbibliography
+
+\appendixsection{A}
+Appendices (if any) are placed after the references, labelled A, B, C, \ldots{}
+and count towards the 10-page limit.
+
+\end{document}
