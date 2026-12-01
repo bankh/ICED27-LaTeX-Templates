@@ -7,7 +7,7 @@
 %% (26th International Conference on Engineering Design, Hamburg 2027,
 %%  Proceedings of the Design Society, Volume 7).
 %% Not an official Design Society template. The ICED27 logo and header text
-%% belong to the conference organisers.
+%% belong to the conference organizers.
 %%
 %% Formatting follows the official ICED27 Word template and Instructions for
 %% Authors. The matching Word style names are given in comments.
@@ -48,7 +48,7 @@
 \pagestyle{empty}
 
 %% ---------------------------------------------------------------------
-%% Colours used by the template
+%% Colors used by the template
 %% ---------------------------------------------------------------------
 \RequirePackage[table]{xcolor}
 \definecolor{icedblue}{HTML}{305C89}   % headings, title, box frame
@@ -160,7 +160,7 @@
 %% Title + metadata placeholder + first-page header
 %%  Title: Trebuchet MS bold 18 pt, left, 80 pt before, 24 pt after.
 %%  Metadata placeholder: 8.5 cm high box, fill F5F5FF, 2.25 pt top and
-%%  bottom rules. Do not edit; the organisers fill it with authors,
+%%  bottom rules. Do not edit; the organizers fill it with authors,
 %%  affiliations, abstract and keywords during typesetting.
 %% ---------------------------------------------------------------------
 \newlength\iced@boxht
@@ -200,7 +200,7 @@
   \global\let\maketitle\relax}
 \renewcommand\@title{Enter paper title here}
 % Authors, affiliations, abstract and keywords are NOT printed: they are
-% entered in ConfTool and inserted by the organisers.
+% entered in ConfTool and inserted by the organizers.
 \renewcommand\author[1]{\ClassWarning{iced27}{\string\author\space is
   ignored: do not insert author details in the paper}}
 \renewenvironment{abstract}{\ClassWarning{iced27}{The abstract is entered in
@@ -234,12 +234,12 @@
 
 %% ---------------------------------------------------------------------
 %% Figures and tables
-%%  Figure: centred, 9 pt before.
-%%  Figure caption (below): Trebuchet 10 pt, centred, 6 pt before, 9 pt after.
-%%  Table caption (above): Trebuchet 10 pt, centred, 9 pt before, 6 pt after.
+%%  Figure: centered, 9 pt before.
+%%  Figure caption (below): Trebuchet 10 pt, centered, 6 pt before, 9 pt after.
+%%  Table caption (above): Trebuchet 10 pt, centered, 9 pt before, 6 pt after.
 %%  "Figure 1." / "Table 1." labels are bold. Captions must not end in a
-%%  full stop.
-%%  Tables: centred, Times 10 pt, horizontal 0.5 pt rules on top, bottom and
+%%  period.
+%%  Tables: centered, Times 10 pt, horizontal 0.5 pt rules on top, bottom and
 %%  between all rows, no vertical rules, header row bold, cell padding
 %%  0.1 cm left/right and 1 pt top/bottom. One blank line between a table and
 %%  following text.
@@ -261,7 +261,7 @@
 \setlength\intextsep{9pt plus 2pt minus 2pt}
 \setlength\textfloatsep{12.65pt plus 2pt minus 2pt}
 \setlength\floatsep{12.65pt plus 2pt minus 2pt}
-% Figures and tables are centred on the page. \centering must go inside the
+% Figures and tables are centered on the page. \centering must go inside the
 % float box (\@floatboxreset), because \@parboxrestore resets alignment.
 \g@addto@macro\@floatboxreset{\centering}
 \AtBeginEnvironment{table}{\small\renewcommand\arraystretch{1.17}}
@@ -317,7 +317,7 @@
     urlcolor=black,pdfborder={0 0 0}]{hyperref}%
   \urlstyle{same}}
 
-%% Appendices: unnumbered headings labelled "Appendix A", "Appendix B", ...
+%% Appendices: unnumbered headings labeled "Appendix A", "Appendix B", ...
 \newcommand\appendixsection[1]{\section*{Appendix #1}}
 
 %% Character styles: Strong = \textbf, Emphasis = \emph / \textit,
